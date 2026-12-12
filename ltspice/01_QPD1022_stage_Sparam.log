@@ -1,0 +1,21 @@
+LTspice 26.0.1 for Windows
+Circuit: D:\Claude Ee 433\ltspice\01_QPD1022_stage_Sparam.net
+Start Time: Fri Dec 11 15:13:47 2026
+Options:plotwinsize=0
+solver = Normal
+Maximum thread count: 16
+tnom = 27
+temp = 27
+method = Gear
+Direct Newton iteration succeeded in finding operating point.
+Total elapsed time: 0.069 seconds.
+
+Files loaded:
+D:\Claude Ee 433\ltspice\01_QPD1022_stage_Sparam.net
+
+s21_7125: S21(v1) =(10.0339003767dB,122.205621467°) at 7125000000
+s11_7125: S11(v1) =(-10.5686764644dB,-12.2349364877°) at 7125000000
+s21_7760: S21(v1) =(10.0892201854dB,45.1285049977°) at 7760000000
+s11_7760: S11(v1) =(-9.58787649381dB,-141.707601157°) at 7760000000
+s21_8400: S21(v1) =(10.4687414089dB,-41.2360679792°) at 8400000000
+s11_8400: S11(v1) =(-15.8041934867dB,15.7779786168°) at 8400000000

@@ -1,0 +1,114 @@
+LTspice 26.0.1 for Windows
+Circuit: D:\Claude Ee 433\ltspice\02_QPD1022_stage_largesignal.net
+Start Time: Fri Dec 11 15:14:58 2026
+Options:plotwinsize=0 numdgt=7 reltol=1e-4 maxstep=0.4p
+
+.step pin=10
+solver = Normal
+Maximum thread count: 16
+tnom = 27
+temp = 27
+method = Gear
+reltol = 0.0001
+Direct Newton iteration succeeded in finding operating point.
+
+.step pin=20
+Direct Newton iteration succeeded in finding operating point.
+
+.step pin=24
+Direct Newton iteration succeeded in finding operating point.
+
+.step pin=26
+Direct Newton iteration succeeded in finding operating point.
+
+.step pin=27
+Direct Newton iteration succeeded in finding operating point.
+
+.step pin=27.6
+Direct Newton iteration succeeded in finding operating point.
+
+.step pin=28
+Direct Newton iteration succeeded in finding operating point.
+
+.step pin=29
+Direct Newton iteration succeeded in finding operating point.
+
+.step pin=30
+Direct Newton iteration succeeded in finding operating point.
+Total elapsed time: 9.032 seconds.
+
+Files loaded:
+D:\Claude Ee 433\ltspice\02_QPD1022_stage_largesignal.net
+
+
+Measurement: pout_w
+  step	AVG(V(out)*V(out)/50 )	FROM	TO
+     1	0.0835501124412	3.221649e-08	3.350515e-08
+     2	1.29619846174	3.221649e-08	3.350515e-08
+     3	3.60098422718	3.221649e-08	3.350515e-08
+     4	4.76959012423	3.221649e-08	3.350515e-08
+     5	5.18050145139	3.221649e-08	3.350515e-08
+     6	5.38406777189	3.221649e-08	3.350515e-08
+     7	5.50751826495	3.221649e-08	3.350515e-08
+     8	5.78744383462	3.221649e-08	3.350515e-08
+     9	6.02833624682	3.221649e-08	3.350515e-08
+
+Measurement: pdc_w
+  step	AVG(-V(vdd)*I(Vdd) )	FROM	TO
+     1	1.45866125056	3.221649e-08	3.350515e-08
+     2	4.44720337897	3.221649e-08	3.350515e-08
+     3	7.37745520403	3.221649e-08	3.350515e-08
+     4	8.72035092125	3.221649e-08	3.350515e-08
+     5	9.25677735473	3.221649e-08	3.350515e-08
+     6	9.55227972478	3.221649e-08	3.350515e-08
+     7	9.74646808654	3.221649e-08	3.350515e-08
+     8	10.2462106843	3.221649e-08	3.350515e-08
+     9	10.7662281513	3.221649e-08	3.350515e-08
+
+Measurement: pout_dbm
+  step	10*log10(Pout_W/1m)
+     1	19.219470387
+     2	31.1267150172
+     3	35.564212191
+     4	36.7848105945
+     5	37.1437179971
+     6	37.3111051793
+     7	37.409559461
+     8	37.6248678935
+     9	37.8019746827
+
+Measurement: gain_db
+  step	Pout_dBm-Pin
+     1	9.21947038701
+     2	11.1267150172
+     3	11.564212191
+     4	10.7848105945
+     5	10.1437179971
+     6	9.71110517927
+     7	9.40955946105
+     8	8.62486789351
+     9	7.80197468272
+
+Measurement: pae_pct
+  step	100*(Pout_W-1m*10**(Pin/10))/Pdc_W
+     1	5.04230248202
+     2	26.8977683232
+     3	45.4058410575
+     4	50.1296678673
+     5	50.5501432999
+     6	50.3401070017
+     7	50.0341341824
+     8	48.7313383819
+     9	46.7047156732
+
+Measurement: vd_peak
+  step	MAX(V(di,si) )	FROM	TO
+     1	22.1425110055	3.221649e-08	3.350515e-08
+     2	28.5847400991	3.221649e-08	3.350515e-08
+     3	34.3573549877	3.221649e-08	3.350515e-08
+     4	36.4661493221	3.221649e-08	3.350515e-08
+     5	37.1208103852	3.221649e-08	3.350515e-08
+     6	37.4268431378	3.221649e-08	3.350515e-08
+     7	37.606104483	3.221649e-08	3.350515e-08
+     8	37.9972617817	3.221649e-08	3.350515e-08
+     9	38.3206671508	3.221649e-08	3.350515e-08

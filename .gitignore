@@ -1,0 +1,22 @@
+__pycache__/
+*.pyc
+*.pkl
+*.log
+# LTspice outputs
+*.raw
+*.op.raw
+*.db
+# KiCad local/backup files
+*.kicad_prl
+*-backups/
+.history/
+fp-info-cache
+*.lck
+# LaTeX build files
+*.aux
+*.toc
+*.fls
+*.fdb_latexmk
+*.xdv
+*.out
+!ltspice/*.log

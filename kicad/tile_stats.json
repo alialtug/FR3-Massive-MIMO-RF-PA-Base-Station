@@ -1,0 +1,26 @@
+{
+ "stitch": 1176,
+ "nets": 341,
+ "vias": 2024,
+ "fps": 728,
+ "viol": 0,
+ "vias_by_kind": {
+  "pwr": 128,
+  "probe": 128,
+  "paout": 16,
+  "stitch": 1176,
+  "gnd_buried": 64,
+  "bias": 208,
+  "gnd": 304
+ },
+ "fps_by_kind": {
+  "PWR_TERM": 8,
+  "DIE_QPD2018D": 32,
+  "QFN16_QPD1022": 16,
+  "DIE_QPD2060D": 16,
+  "C_0402": 320,
+  "SMPM_JACK": 16,
+  "IFPAD": 96,
+  "R_0402": 224
+ }
+}

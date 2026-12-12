@@ -1,0 +1,38 @@
+{
+ "P_ant_dBm": 27.969048741252685,
+ "Pdc_path": 9.361735150877369,
+ "eff_path": 0.3771900422522066,
+ "Pdc_panel": 2396.6041986246064,
+ "Prf_panel": 929.0726368263113,
+ "I_panel": 85.59300709373595,
+ "diss_pa": 1.3010028244723761,
+ "Rth": {
+  "junction_to_paddle": 22.0,
+  "package_to_pcb": 1.5,
+  "via_farm_and_planes": 6.0,
+  "tim_to_coldplate": 2.0
+ },
+ "Rtot": 31.5,
+ "Tj_peak": 91.98158897087984,
+ "Q_panel": 1384.9510285260344,
+ "flow_lpm": 2.981951975295289,
+ "I_tile": 5.349562943358497,
+ "dV_tile": 0.00038886227776365454,
+ "dV_bus": 0.004456471241841274,
+ "dV_head": 0.0053477654902095275,
+ "dV_total": 0.010193099009814455,
+ "dV_burst": 0.006079048799271019,
+ "cost": {
+  "PA MMIC GaN-on-SiC (die $0.55/mm2 + QFN 3x3 + test $0.9) x1024": 2532.3520000000003,
+  "Driver MMIC (die + QFN 2x2 + test) x256": 266.24,
+  "Hybrid PCB (2x RO4730G3 + FR4 + RO4350B, 7 layers) 0.34 m2 @ $2400/m2": 810.7042560000001,
+  "Passives (Wilkinson R, decaps, bias), connectors/interposers": 601.6,
+  "Bias/sequencing (-5V charge pump, drain switch, DAC) x16 tiles": 144.0,
+  "Al cold plate with brazed channels, machined pockets": 380.0,
+  "Cu bus bars, PSU interface": 60.0,
+  "Assembly + RF test (SMT 1.6k parts, x-ray, cal)": 650.0
+ },
+ "cost_total": 5444.896256,
+ "panel_mm": 581.2,
+ "area_m2": 0.33779344000000006
+}
